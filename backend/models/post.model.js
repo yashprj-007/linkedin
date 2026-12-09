@@ -32,5 +32,5 @@ comment:[
 
 },{timestamps:true})
 
-const Post=mongoose.model("Post",postSchema)
-export default Post
+const post=mongoose.model("Post",postSchema)
+export default post
