@@ -1,21 +1,17 @@
-
 import React, { createContext } from 'react'
-
-export const authDataContext = createContext()
-
-function AuthContext({ children }) {
-
-    const serverUrl = "https://linkedin-backend-213m.onrender.com"
-
-    const value = {
+export const authDataContext=createContext()
+function AuthContext({children}) {
+const serverUrl = "https://linkedin-backend-213m.onrender.com"
+    let value={
         serverUrl
     }
-
-    return (
-        <authDataContext.Provider value={value}>
-            {children}
-        </authDataContext.Provider>
-    )
+  return (
+    <div>
+     <authDataContext.Provider value={value}> 
+     {children}
+     </authDataContext.Provider> 
+    </div>
+  )
 }
 
 export default AuthContext
