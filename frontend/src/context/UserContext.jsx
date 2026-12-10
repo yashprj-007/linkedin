@@ -67,4 +67,4 @@ getCurrentUser();
   )
 }
 
-export default UserContext
+export default userContext
